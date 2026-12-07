@@ -96,6 +96,7 @@ formulario.addEventListener("submit", async (evento) => {
     }
 });
 
+
 botaoAtualizar.addEventListener("click", listarUsuarios);
 
 // Carregar a lista assim que a página abrir
